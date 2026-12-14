@@ -1,0 +1,14 @@
+Journal de génération UML vers Java
+Modèle source : Gestion_Location_Vehicules.xmi.uml
+Classes Java générées : 18
+Énumérations générées : 7
+Répartition des classes : model=12, view=3, controller=3
+Contraintes OCL générées : 16
+Types pris en charge :
+- Types primitifs et chaînes de caractères
+- Dates
+- Classes UML
+- Énumérations UML
+- Collections génériques (List<T>)
+Les opérations UML sont générées avec leurs signatures et des corps de méthodes initiaux. La logique métier reste à implémenter.
+Compilation Java : vérifier séparément avec javac.

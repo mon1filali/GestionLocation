@@ -1,0 +1,1 @@
+Transformation terminée. Consultez generated-code/ et generation-log.txt.

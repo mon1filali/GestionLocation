@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Profile name="Gestion_Location_Vehicules_profile" xmi:id="kRLskEWGAqAWvQjM_profile" xmi:version="2.1" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/2.0.0/UML" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1">
+	<packageImport xmi:id="kRLskEWGAqAWvQjM_profile_UMLMetaModel">
+		<importedPackage href="pathmap://UML_METAMODELS/UML.metamodel.uml#_0" xmi:type="uml:Model"/>
+	</packageImport>
+	<eAnnotations source="http://www.eclipse.org/uml2/2.0.0/UML" xmi:id="kRLskEWGAqAWvQjM_profile_definition">
+		<contents name="Gestion_Location_Vehicules_profile" nsPrefix="Gestion_Location_Vehicules_profile" nsURI="http:///schemas/Gestion_Location_Vehicules_profile/0" xmi:id="kRLskEWGAqAWvQjM_content" xmi:type="ecore:EPackage">
+			<eClassifiers name="UseCase" xmi:id="QpLskEWGAqAWvQs9_classifier" xmi:type="ecore:EClass">
+				<eAnnotations references="QpLskEWGAqAWvQs9" source="http://www.eclipse.org/uml2/2.0.0/UML" xmi:id="QpLskEWGAqAWvQs9_annotation"/>
+				<eStructuralFeatures lowerBound="1" name="base_UseCase" ordered="false" xmi:id="QpLskEWGAqAWvQs9_structuralFeature" xmi:type="ecore:EReference">
+					<eType href="http://www.eclipse.org/uml2/2.0.0/UML#//UseCase" xmi:type="ecore:EClass"/>
+				</eStructuralFeatures>
+				<eStructuralFeatures lowerBound="1" name="Level" ordered="false" xmi:id="opLskEWGAqAWvQs__structuralFeature" xmi:type="ecore:EAttribute">
+					<eType href="http://www.eclipse.org/emf/2002/Ecore#//EString" xmi:type="ecore:EDataType"/>
+				</eStructuralFeatures>
+				<eStructuralFeatures lowerBound="1" name="Complexity" ordered="false" xmi:id="YpLskEWGAqAWvQtA_structuralFeature" xmi:type="ecore:EAttribute">
+					<eType href="http://www.eclipse.org/emf/2002/Ecore#//EString" xmi:type="ecore:EDataType"/>
+				</eStructuralFeatures>
+				<eStructuralFeatures lowerBound="1" name="Use Case Status" ordered="false" xmi:id="4pLskEWGAqAWvQtB_structuralFeature" xmi:type="ecore:EAttribute">
+					<eType href="http://www.eclipse.org/emf/2002/Ecore#//EString" xmi:type="ecore:EDataType"/>
+				</eStructuralFeatures>
+				<eStructuralFeatures lowerBound="1" name="Implementation Status" ordered="false" xmi:id="EpLskEWGAqAWvQtC_structuralFeature" xmi:type="ecore:EAttribute">
+					<eType href="http://www.eclipse.org/emf/2002/Ecore#//EString" xmi:type="ecore:EDataType"/>
+				</eStructuralFeatures>
+				<eStructuralFeatures lowerBound="1" name="Preconditions" ordered="false" xmi:id="EpLskEWGAqAWvQtD_structuralFeature" xmi:type="ecore:EAttribute">
+					<eType href="http://www.eclipse.org/emf/2002/Ecore#//EString" xmi:type="ecore:EDataType"/>
+				</eStructuralFeatures>
+				<eStructuralFeatures lowerBound="1" name="Post-conditions" ordered="false" xmi:id="kpLskEWGAqAWvQtE_structuralFeature" xmi:type="ecore:EAttribute">
+					<eType href="http://www.eclipse.org/emf/2002/Ecore#//EString" xmi:type="ecore:EDataType"/>
+				</eStructuralFeatures>
+				<eStructuralFeatures lowerBound="1" name="Author" ordered="false" xmi:id="kpLskEWGAqAWvQtF_structuralFeature" xmi:type="ecore:EAttribute">
+					<eType href="http://www.eclipse.org/emf/2002/Ecore#//EString" xmi:type="ecore:EDataType"/>
+				</eStructuralFeatures>
+				<eStructuralFeatures lowerBound="1" name="Assumptions" ordered="false" xmi:id="UpLskEWGAqAWvQtG_structuralFeature" xmi:type="ecore:EAttribute">
+					<eType href="http://www.eclipse.org/emf/2002/Ecore#//EString" xmi:type="ecore:EDataType"/>
+				</eStructuralFeatures>
+			</eClassifiers>
+			<eClassifiers name="CaseStory" xmi:id="ipLskEWGAqAWvQtH_classifier" xmi:type="ecore:EClass">
+				<eAnnotations references="ipLskEWGAqAWvQtH" source="http://www.eclipse.org/uml2/2.0.0/UML" xmi:id="ipLskEWGAqAWvQtH_annotation"/>
+				<eStructuralFeatures lowerBound="1" name="base_UseCase" ordered="false" xmi:id="ipLskEWGAqAWvQtH_structuralFeature" xmi:type="ecore:EReference">
+					<eType href="http://www.eclipse.org/uml2/2.0.0/UML#//UseCase" xmi:type="ecore:EClass"/>
+				</eStructuralFeatures>
+			</eClassifiers>
+			<eClassifiers name="Context" xmi:id="WpLskEWGAqAWvQtI_classifier" xmi:type="ecore:EClass">
+				<eAnnotations references="WpLskEWGAqAWvQtI" source="http://www.eclipse.org/uml2/2.0.0/UML" xmi:id="WpLskEWGAqAWvQtI_annotation"/>
+				<eStructuralFeatures lowerBound="1" name="base_UseCase" ordered="false" xmi:id="WpLskEWGAqAWvQtI_structuralFeature" xmi:type="ecore:EReference">
+					<eType href="http://www.eclipse.org/uml2/2.0.0/UML#//UseCase" xmi:type="ecore:EClass"/>
+				</eStructuralFeatures>
+			</eClassifiers>
+			<eClassifiers name="Include" xmi:id="cHxRkEWGAqAWvRCx_classifier" xmi:type="ecore:EClass">
+				<eAnnotations references="cHxRkEWGAqAWvRCx" source="http://www.eclipse.org/uml2/2.0.0/UML" xmi:id="cHxRkEWGAqAWvRCx_annotation"/>
+				<eStructuralFeatures lowerBound="1" name="base_Include" ordered="false" xmi:id="cHxRkEWGAqAWvRCx_structuralFeature" xmi:type="ecore:EReference">
+					<eType href="http://www.eclipse.org/uml2/2.0.0/UML#//Include" xmi:type="ecore:EClass"/>
+				</eStructuralFeatures>
+			</eClassifiers>
+			<eClassifiers name="Extend" xmi:id="qhfZkEWGAqAWvRFx_classifier" xmi:type="ecore:EClass">
+				<eAnnotations references="qhfZkEWGAqAWvRFx" source="http://www.eclipse.org/uml2/2.0.0/UML" xmi:id="qhfZkEWGAqAWvRFx_annotation"/>
+				<eStructuralFeatures lowerBound="1" name="base_Extend" ordered="false" xmi:id="qhfZkEWGAqAWvRFx_structuralFeature" xmi:type="ecore:EReference">
+					<eType href="http://www.eclipse.org/uml2/2.0.0/UML#//Extend" xmi:type="ecore:EClass"/>
+				</eStructuralFeatures>
+			</eClassifiers>
+			<eClassifiers name="enumeration" xmi:id="58kCUEWGAqAWvRPb_classifier" xmi:type="ecore:EClass">
+				<eAnnotations references="58kCUEWGAqAWvRPb" source="http://www.eclipse.org/uml2/2.0.0/UML" xmi:id="58kCUEWGAqAWvRPb_annotation"/>
+				<eStructuralFeatures lowerBound="1" name="base_Class" ordered="false" xmi:id="58kCUEWGAqAWvRPb_structuralFeature" xmi:type="ecore:EReference">
+					<eType href="http://www.eclipse.org/uml2/2.0.0/UML#//Class" xmi:type="ecore:EClass"/>
+				</eStructuralFeatures>
+			</eClassifiers>
+			<eClassifiers name="boundary" xmi:id="chliMkWGAqBwAQyC_classifier" xmi:type="ecore:EClass">
+				<eAnnotations references="chliMkWGAqBwAQyC" source="http://www.eclipse.org/uml2/2.0.0/UML" xmi:id="chliMkWGAqBwAQyC_annotation"/>
+				<eStructuralFeatures lowerBound="1" name="base_InteractionLifeLine" ordered="false" xmi:id="chliMkWGAqBwAQyC_structuralFeature" xmi:type="ecore:EReference">
+					<eType href="http://www.eclipse.org/uml2/2.0.0/UML#//InteractionLifeLine" xmi:type="ecore:EClass"/>
+				</eStructuralFeatures>
+			</eClassifiers>
+			<eClassifiers name="control" xmi:id="cjViMkWGAqBwAQyM_classifier" xmi:type="ecore:EClass">
+				<eAnnotations references="cjViMkWGAqBwAQyM" source="http://www.eclipse.org/uml2/2.0.0/UML" xmi:id="cjViMkWGAqBwAQyM_annotation"/>
+				<eStructuralFeatures lowerBound="1" name="base_InteractionLifeLine" ordered="false" xmi:id="cjViMkWGAqBwAQyM_structuralFeature" xmi:type="ecore:EReference">
+					<eType href="http://www.eclipse.org/uml2/2.0.0/UML#//InteractionLifeLine" xmi:type="ecore:EClass"/>
+				</eStructuralFeatures>
+			</eClassifiers>
+			<eClassifiers name="entity" xmi:id="oNtiMkWGAqBwAQyW_classifier" xmi:type="ecore:EClass">
+				<eAnnotations references="oNtiMkWGAqBwAQyW" source="http://www.eclipse.org/uml2/2.0.0/UML" xmi:id="oNtiMkWGAqBwAQyW_annotation"/>
+				<eStructuralFeatures lowerBound="1" name="base_InteractionLifeLine" ordered="false" xmi:id="oNtiMkWGAqBwAQyW_structuralFeature" xmi:type="ecore:EReference">
+					<eType href="http://www.eclipse.org/uml2/2.0.0/UML#//InteractionLifeLine" xmi:type="ecore:EClass"/>
+				</eStructuralFeatures>
+			</eClassifiers>
+			<eClassifiers name="control" xmi:id="9SVZMkWGAqBwARSC_classifier" xmi:type="ecore:EClass">
+				<eAnnotations references="9SVZMkWGAqBwARSC" source="http://www.eclipse.org/uml2/2.0.0/UML" xmi:id="9SVZMkWGAqBwARSC_annotation"/>
+				<eStructuralFeatures lowerBound="1" name="base_Class" ordered="false" xmi:id="9SVZMkWGAqBwARSC_structuralFeature" xmi:type="ecore:EReference">
+					<eType href="http://www.eclipse.org/uml2/2.0.0/UML#//Class" xmi:type="ecore:EClass"/>
+				</eStructuralFeatures>
+			</eClassifiers>
+			<eClassifiers name="boundary" xmi:id="1NG5MkWGAqBwARSn_classifier" xmi:type="ecore:EClass">
+				<eAnnotations references="1NG5MkWGAqBwARSn" source="http://www.eclipse.org/uml2/2.0.0/UML" xmi:id="1NG5MkWGAqBwARSn_annotation"/>
+				<eStructuralFeatures lowerBound="1" name="base_Class" ordered="false" xmi:id="1NG5MkWGAqBwARSn_structuralFeature" xmi:type="ecore:EReference">
+					<eType href="http://www.eclipse.org/uml2/2.0.0/UML#//Class" xmi:type="ecore:EClass"/>
+				</eStructuralFeatures>
+			</eClassifiers>
+			<eClassifiers name="enumeration" xmi:id="58kCUEWGAqAWvRPb_classifier" xmi:type="ecore:EClass">
+				<eAnnotations references="58kCUEWGAqAWvRPb" source="http://www.eclipse.org/uml2/2.0.0/UML" xmi:id="58kCUEWGAqAWvRPb_annotation"/>
+				<eStructuralFeatures lowerBound="1" name="base_Enumeration" ordered="false" xmi:id="58kCUEWGAqAWvRPb_structuralFeature" xmi:type="ecore:EReference">
+					<eType href="http://www.eclipse.org/uml2/2.0.0/UML#//Enumeration" xmi:type="ecore:EClass"/>
+				</eStructuralFeatures>
+			</eClassifiers>
+			<eClassifiers name="entity" xmi:id="oNtiMkWGAqBwAQyW_classifier" xmi:type="ecore:EClass">
+				<eAnnotations references="oNtiMkWGAqBwAQyW" source="http://www.eclipse.org/uml2/2.0.0/UML" xmi:id="oNtiMkWGAqBwAQyW_annotation"/>
+				<eStructuralFeatures lowerBound="1" name="base_Lifeline" ordered="false" xmi:id="oNtiMkWGAqBwAQyW_structuralFeature" xmi:type="ecore:EReference">
+					<eType href="http://www.eclipse.org/uml2/2.0.0/UML#//Lifeline" xmi:type="ecore:EClass"/>
+				</eStructuralFeatures>
+			</eClassifiers>
+		</contents>
+	</eAnnotations>
+	<packagedElement name="UseCase" xmi:id="QpLskEWGAqAWvQs9" xmi:type="uml:Stereotype">
+		<ownedAttribute association="QpLskEWGAqAWvQs9_extension" name="base_UseCase" xmi:id="QpLskEWGAqAWvQs9_to">
+			<type href="pathmap://UML_METAMODELS/UML.metamodel.uml#UseCase" xmi:type="uml:Class"/>
+		</ownedAttribute>
+		<ownedAttribute name="Level" xmi:id="opLskEWGAqAWvQs_">
+			<type href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String" xmi:type="uml:PrimitiveType"/>
+			<xmi:Extension extender="Visual Paradigm">
+				<type value="2"/>
+			</xmi:Extension>
+		</ownedAttribute>
+		<ownedAttribute name="Complexity" xmi:id="YpLskEWGAqAWvQtA">
+			<type href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String" xmi:type="uml:PrimitiveType"/>
+			<xmi:Extension extender="Visual Paradigm">
+				<type value="2"/>
+			</xmi:Extension>
+		</ownedAttribute>
+		<ownedAttribute name="Use Case Status" xmi:id="4pLskEWGAqAWvQtB">
+			<type href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String" xmi:type="uml:PrimitiveType"/>
+			<xmi:Extension extender="Visual Paradigm">
+				<type value="2"/>
+			</xmi:Extension>
+		</ownedAttribute>
+		<ownedAttribute name="Implementation Status" xmi:id="EpLskEWGAqAWvQtC">
+			<type href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String" xmi:type="uml:PrimitiveType"/>
+			<xmi:Extension extender="Visual Paradigm">
+				<type value="2"/>
+			</xmi:Extension>
+		</ownedAttribute>
+		<ownedAttribute name="Preconditions" xmi:id="EpLskEWGAqAWvQtD">
+			<type href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String" xmi:type="uml:PrimitiveType"/>
+			<xmi:Extension extender="Visual Paradigm">
+				<type value="4"/>
+			</xmi:Extension>
+		</ownedAttribute>
+		<ownedAttribute name="Post-conditions" xmi:id="kpLskEWGAqAWvQtE">
+			<type href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String" xmi:type="uml:PrimitiveType"/>
+			<xmi:Extension extender="Visual Paradigm">
+				<type value="4"/>
+			</xmi:Extension>
+		</ownedAttribute>
+		<ownedAttribute name="Author" xmi:id="kpLskEWGAqAWvQtF">
+			<type href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String" xmi:type="uml:PrimitiveType"/>
+			<xmi:Extension extender="Visual Paradigm">
+				<type value="0"/>
+			</xmi:Extension>
+		</ownedAttribute>
+		<ownedAttribute name="Assumptions" xmi:id="UpLskEWGAqAWvQtG">
+			<type href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String" xmi:type="uml:PrimitiveType"/>
+			<xmi:Extension extender="Visual Paradigm">
+				<type value="4"/>
+			</xmi:Extension>
+		</ownedAttribute>
+	</packagedElement>
+	<packagedElement memberEnd="QpLskEWGAqAWvQs9_from QpLskEWGAqAWvQs9_to" name="UseCase_UseCase" xmi:id="QpLskEWGAqAWvQs9_extension" xmi:type="uml:Extension">
+		<ownedEnd aggregation="composite" association="QpLskEWGAqAWvQs9_extension" type="QpLskEWGAqAWvQs9" xmi:id="QpLskEWGAqAWvQs9_from" xmi:type="uml:ExtensionEnd"/>
+	</packagedElement>
+	<packagedElement name="Case Story" xmi:id="ipLskEWGAqAWvQtH" xmi:type="uml:Stereotype">
+		<ownedAttribute association="ipLskEWGAqAWvQtH_extension" name="base_UseCase" xmi:id="ipLskEWGAqAWvQtH_to">
+			<type href="pathmap://UML_METAMODELS/UML.metamodel.uml#UseCase" xmi:type="uml:Class"/>
+		</ownedAttribute>
+	</packagedElement>
+	<packagedElement memberEnd="ipLskEWGAqAWvQtH_from ipLskEWGAqAWvQtH_to" name="UseCase_CaseStory" xmi:id="ipLskEWGAqAWvQtH_extension" xmi:type="uml:Extension">
+		<ownedEnd aggregation="composite" association="ipLskEWGAqAWvQtH_extension" type="ipLskEWGAqAWvQtH" xmi:id="ipLskEWGAqAWvQtH_from" xmi:type="uml:ExtensionEnd"/>
+	</packagedElement>
+	<packagedElement name="Context" xmi:id="WpLskEWGAqAWvQtI" xmi:type="uml:Stereotype">
+		<ownedAttribute association="WpLskEWGAqAWvQtI_extension" name="base_UseCase" xmi:id="WpLskEWGAqAWvQtI_to">
+			<type href="pathmap://UML_METAMODELS/UML.metamodel.uml#UseCase" xmi:type="uml:Class"/>
+		</ownedAttribute>
+	</packagedElement>
+	<packagedElement memberEnd="WpLskEWGAqAWvQtI_from WpLskEWGAqAWvQtI_to" name="UseCase_Context" xmi:id="WpLskEWGAqAWvQtI_extension" xmi:type="uml:Extension">
+		<ownedEnd aggregation="composite" association="WpLskEWGAqAWvQtI_extension" type="WpLskEWGAqAWvQtI" xmi:id="WpLskEWGAqAWvQtI_from" xmi:type="uml:ExtensionEnd"/>
+	</packagedElement>
+	<packagedElement name="Include" xmi:id="cHxRkEWGAqAWvRCx" xmi:type="uml:Stereotype">
+		<ownedAttribute association="cHxRkEWGAqAWvRCx_extension" name="base_Include" xmi:id="cHxRkEWGAqAWvRCx_to">
+			<type href="pathmap://UML_METAMODELS/UML.metamodel.uml#Include" xmi:type="uml:Class"/>
+		</ownedAttribute>
+	</packagedElement>
+	<packagedElement memberEnd="cHxRkEWGAqAWvRCx_from cHxRkEWGAqAWvRCx_to" name="Include_Include" xmi:id="cHxRkEWGAqAWvRCx_extension" xmi:type="uml:Extension">
+		<ownedEnd aggregation="composite" association="cHxRkEWGAqAWvRCx_extension" type="cHxRkEWGAqAWvRCx" xmi:id="cHxRkEWGAqAWvRCx_from" xmi:type="uml:ExtensionEnd"/>
+	</packagedElement>
+	<packagedElement name="Extend" xmi:id="qhfZkEWGAqAWvRFx" xmi:type="uml:Stereotype">
+		<ownedAttribute association="qhfZkEWGAqAWvRFx_extension" name="base_Extend" xmi:id="qhfZkEWGAqAWvRFx_to">
+			<type href="pathmap://UML_METAMODELS/UML.metamodel.uml#Extend" xmi:type="uml:Class"/>
+		</ownedAttribute>
+	</packagedElement>
+	<packagedElement memberEnd="qhfZkEWGAqAWvRFx_from qhfZkEWGAqAWvRFx_to" name="Extend_Extend" xmi:id="qhfZkEWGAqAWvRFx_extension" xmi:type="uml:Extension">
+		<ownedEnd aggregation="composite" association="qhfZkEWGAqAWvRFx_extension" type="qhfZkEWGAqAWvRFx" xmi:id="qhfZkEWGAqAWvRFx_from" xmi:type="uml:ExtensionEnd"/>
+	</packagedElement>
+	<packagedElement name="enumeration" xmi:id="58kCUEWGAqAWvRPb" xmi:type="uml:Stereotype">
+		<ownedAttribute association="58kCUEWGAqAWvRPb_extension" name="base_Class" xmi:id="58kCUEWGAqAWvRPb_to">
+			<type href="pathmap://UML_METAMODELS/UML.metamodel.uml#Class" xmi:type="uml:Class"/>
+		</ownedAttribute>
+	</packagedElement>
+	<packagedElement memberEnd="58kCUEWGAqAWvRPb_from 58kCUEWGAqAWvRPb_to" name="Class_enumeration" xmi:id="58kCUEWGAqAWvRPb_extension" xmi:type="uml:Extension">
+		<ownedEnd aggregation="composite" association="58kCUEWGAqAWvRPb_extension" type="58kCUEWGAqAWvRPb" xmi:id="58kCUEWGAqAWvRPb_from" xmi:type="uml:ExtensionEnd"/>
+	</packagedElement>
+	<packagedElement name="boundary" xmi:id="chliMkWGAqBwAQyC" xmi:type="uml:Stereotype">
+		<ownedAttribute association="chliMkWGAqBwAQyC_extension" name="base_InteractionLifeLine" xmi:id="chliMkWGAqBwAQyC_to">
+			<type href="pathmap://UML_METAMODELS/UML.metamodel.uml#InteractionLifeLine" xmi:type="uml:Class"/>
+		</ownedAttribute>
+	</packagedElement>
+	<packagedElement memberEnd="chliMkWGAqBwAQyC_from chliMkWGAqBwAQyC_to" name="InteractionLifeLine_boundary" xmi:id="chliMkWGAqBwAQyC_extension" xmi:type="uml:Extension">
+		<ownedEnd aggregation="composite" association="chliMkWGAqBwAQyC_extension" type="chliMkWGAqBwAQyC" xmi:id="chliMkWGAqBwAQyC_from" xmi:type="uml:ExtensionEnd"/>
+	</packagedElement>
+	<packagedElement name="control" xmi:id="cjViMkWGAqBwAQyM" xmi:type="uml:Stereotype">
+		<ownedAttribute association="cjViMkWGAqBwAQyM_extension" name="base_InteractionLifeLine" xmi:id="cjViMkWGAqBwAQyM_to">
+			<type href="pathmap://UML_METAMODELS/UML.metamodel.uml#InteractionLifeLine" xmi:type="uml:Class"/>
+		</ownedAttribute>
+	</packagedElement>
+	<packagedElement memberEnd="cjViMkWGAqBwAQyM_from cjViMkWGAqBwAQyM_to" name="InteractionLifeLine_control" xmi:id="cjViMkWGAqBwAQyM_extension" xmi:type="uml:Extension">
+		<ownedEnd aggregation="composite" association="cjViMkWGAqBwAQyM_extension" type="cjViMkWGAqBwAQyM" xmi:id="cjViMkWGAqBwAQyM_from" xmi:type="uml:ExtensionEnd"/>
+	</packagedElement>
+	<packagedElement name="entity" xmi:id="oNtiMkWGAqBwAQyW" xmi:type="uml:Stereotype">
+		<ownedAttribute association="oNtiMkWGAqBwAQyW_extension" name="base_InteractionLifeLine" xmi:id="oNtiMkWGAqBwAQyW_to">
+			<type href="pathmap://UML_METAMODELS/UML.metamodel.uml#InteractionLifeLine" xmi:type="uml:Class"/>
+		</ownedAttribute>
+	</packagedElement>
+	<packagedElement memberEnd="oNtiMkWGAqBwAQyW_from oNtiMkWGAqBwAQyW_to" name="InteractionLifeLine_entity" xmi:id="oNtiMkWGAqBwAQyW_extension" xmi:type="uml:Extension">
+		<ownedEnd aggregation="composite" association="oNtiMkWGAqBwAQyW_extension" type="oNtiMkWGAqBwAQyW" xmi:id="oNtiMkWGAqBwAQyW_from" xmi:type="uml:ExtensionEnd"/>
+	</packagedElement>
+	<packagedElement name="control" xmi:id="9SVZMkWGAqBwARSC" xmi:type="uml:Stereotype">
+		<ownedAttribute association="9SVZMkWGAqBwARSC_extension" name="base_Class" xmi:id="9SVZMkWGAqBwARSC_to">
+			<type href="pathmap://UML_METAMODELS/UML.metamodel.uml#Class" xmi:type="uml:Class"/>
+		</ownedAttribute>
+	</packagedElement>
+	<packagedElement memberEnd="9SVZMkWGAqBwARSC_from 9SVZMkWGAqBwARSC_to" name="Class_control" xmi:id="9SVZMkWGAqBwARSC_extension" xmi:type="uml:Extension">
+		<ownedEnd aggregation="composite" association="9SVZMkWGAqBwARSC_extension" type="9SVZMkWGAqBwARSC" xmi:id="9SVZMkWGAqBwARSC_from" xmi:type="uml:ExtensionEnd"/>
+	</packagedElement>
+	<packagedElement name="boundary" xmi:id="1NG5MkWGAqBwARSn" xmi:type="uml:Stereotype">
+		<ownedAttribute association="1NG5MkWGAqBwARSn_extension" name="base_Class" xmi:id="1NG5MkWGAqBwARSn_to">
+			<type href="pathmap://UML_METAMODELS/UML.metamodel.uml#Class" xmi:type="uml:Class"/>
+		</ownedAttribute>
+	</packagedElement>
+	<packagedElement memberEnd="1NG5MkWGAqBwARSn_from 1NG5MkWGAqBwARSn_to" name="Class_boundary" xmi:id="1NG5MkWGAqBwARSn_extension" xmi:type="uml:Extension">
+		<ownedEnd aggregation="composite" association="1NG5MkWGAqBwARSn_extension" type="1NG5MkWGAqBwARSn" xmi:id="1NG5MkWGAqBwARSn_from" xmi:type="uml:ExtensionEnd"/>
+	</packagedElement>
+	<packagedElement name="enumeration" xmi:id="58kCUEWGAqAWvRPb" xmi:type="uml:Stereotype">
+		<ownedAttribute association="58kCUEWGAqAWvRPb_extension" name="base_Enumeration" xmi:id="58kCUEWGAqAWvRPb_to">
+			<type href="pathmap://UML_METAMODELS/UML.metamodel.uml#Enumeration" xmi:type="uml:Class"/>
+		</ownedAttribute>
+	</packagedElement>
+	<packagedElement memberEnd="58kCUEWGAqAWvRPb_from 58kCUEWGAqAWvRPb_to" name="Class_enumeration" xmi:id="58kCUEWGAqAWvRPb_extension" xmi:type="uml:Extension">
+		<ownedEnd aggregation="composite" association="58kCUEWGAqAWvRPb_extension" type="58kCUEWGAqAWvRPb" xmi:id="58kCUEWGAqAWvRPb_from" xmi:type="uml:ExtensionEnd"/>
+	</packagedElement>
+	<packagedElement name="entity" xmi:id="oNtiMkWGAqBwAQyW" xmi:type="uml:Stereotype">
+		<ownedAttribute association="oNtiMkWGAqBwAQyW_extension" name="base_Lifeline" xmi:id="oNtiMkWGAqBwAQyW_to">
+			<type href="pathmap://UML_METAMODELS/UML.metamodel.uml#Lifeline" xmi:type="uml:Class"/>
+		</ownedAttribute>
+	</packagedElement>
+	<packagedElement memberEnd="oNtiMkWGAqBwAQyW_from oNtiMkWGAqBwAQyW_to" name="InteractionLifeLine_entity" xmi:id="oNtiMkWGAqBwAQyW_extension" xmi:type="uml:Extension">
+		<ownedEnd aggregation="composite" association="oNtiMkWGAqBwAQyW_extension" type="oNtiMkWGAqBwAQyW" xmi:id="oNtiMkWGAqBwAQyW_from" xmi:type="uml:ExtensionEnd"/>
+	</packagedElement>
+</uml:Profile>
